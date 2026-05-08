@@ -1,0 +1,147 @@
+/*Corpo do site*/
+body{
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+}
+/*Cabeçario*/
+header{
+    background-color: cadetblue;
+    color: black;
+    padding: 20px;
+    text-align: center; /* Alinhamento do texto*/
+}
+/*Menu*/
+nav{
+margin-top: 10px;
+}
+nav a {
+    color: brown;
+    text-decoration: nome;
+    margin: 10px;
+}
+nav a:hover{
+    color: blueviolet;
+}
+/*Conteúdo principal*/
+main{
+    padding: 20px;
+}
+/*Seções*/
+section{
+    background-color: cadetblue;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px #333;
+}
+/*titulo*/
+h1{
+    margin: 0;
+}
+h2{
+    color: black;
+}
+/*lista*/
+ul,ol{
+    padding-left: 20px;
+}
+/*Imagens*/
+img{
+     width: 300px;
+}
+/*Tabela*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1;
+    padding: 10;
+    text-align: left;
+}
+th{
+    background-color: black;
+    color: white;
+}
+/*Formulário*/
+    form{
+    display: block;
+    }
+input,textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5;
+}
+/*Rodapé*/
+footer{
+    background-color: whitesmoke;
+    color: brown;
+    text-align: center;
+    padding: 10px;
+}
+/*Botão*/
+button{
+    background-color:darkcyan;
+    color:aquamarine;
+    padding:10;
+    border: nome;
+    border-radius: 5px;
+    cursor:pointer
+} 
+button:hover{
+    background-color: darkslategrey;
+    color:black
+}
+
+/*Resposividade*/
+@media (max-width: 768px){
+    /*Body*/
+    body {padding: 10px;}
+
+    header{
+    text-align:center;
+    padding:10px;
+} 
+h1{font-size: 28px;}
+
+h2{font-size: 22px;}
+
+h3{font-size:18px;}
+
+P{
+    font-size:15px;
+    line-height: 1.5;
+}
+
+nav{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+nav a {
+    display: block;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius:5px;
+    }
+
+section{
+    padding: 15px;
+    margin-bottom: 15px;
+}
+div{
+    width: 100%;
+    box-sizing: border-box;
+}
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+
+
+
+
+}
